@@ -22,7 +22,7 @@
     "symfony/framework-bundle": "^5.4 || ^6.4 || ^7.4 || ^8.1",
     "symfony/serializer": "^5.4 || ^6.4 || ^7.4 || ^8.1",
     "symfony/property-access": "^5.4 || ^6.4 || ^7.4 || ^8.1",
-    "phpstan/phpstan": "^1.4.6",
+    "phpstan/phpstan": "^2.4.0",
     "nyholm/psr7": "^1.4"
   },
   "suggest": {
